@@ -1,0 +1,11 @@
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.admin-box {
+  max-width: 550px;
+  width: 90%;
+  margin: 60px auto !important;
+}

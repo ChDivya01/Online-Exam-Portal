@@ -1,0 +1,17 @@
+.question-box {
+  background: #f8fafc;
+  padding: 12px;
+  border-left: 4px solid #2563eb;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
+
+.option-label {
+  display: block;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.option-label input {
+  margin-right: 8px;
+}
